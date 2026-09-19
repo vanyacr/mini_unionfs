@@ -1,0 +1,3 @@
+*.o
+mini_unionfs
+.DS_Store
